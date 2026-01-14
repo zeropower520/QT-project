@@ -1,0 +1,12 @@
+build/
+*.db
+*.user
+*.autosave
+.moc/
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.autosave
+*.swp
+*~
+.DS_Store
